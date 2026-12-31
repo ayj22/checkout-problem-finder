@@ -227,7 +227,8 @@ def test_a_fault_in_one_part_leaves_the_rest_working_and_can_be_looked_up(monkey
     assert "ZeroDivisionError" in table and "fail" in table and "Look at this" in str([h.value for h in at.html])
 
 
-def test_the_health_tab_finds_everything_in_order_and_a_test_error_works():
+def test_the_health_tab_finds_everything_in_order_and_a_test_error_works(monkeypatch):
+    monkeypatch.setattr(health, "memory_mb", lambda: 200.0)      # the test run's own memory grows with every test and says nothing about the app
     at = start("Your data")
     first = next(h.value for h in at.html if "The method finds a known answer" in h.value)
     assert "Look at this" not in first and first.count("Good") >= 8
