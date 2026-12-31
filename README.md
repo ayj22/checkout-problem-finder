@@ -1,6 +1,6 @@
 # Checkout Problem Finder
 
-[Open the live app](https://ayj22-checkout-problem-finder.streamlit.app) · [Read its story](https://ayj22.github.io/northgate-portfolio/funnel.html)
+[Open the live app](https://ayj22-checkout-problem-finder.streamlit.app/?embed=true) · [Read its story](https://ayj22.github.io/northgate-portfolio/funnel.html)
 
 **Which group of shoppers is stuck, what does it cost, and how would you prove a fix?**
 
